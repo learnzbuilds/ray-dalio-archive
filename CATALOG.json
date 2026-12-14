@@ -3,7 +3,7 @@
  "author": "Ray Dalio",
  "generated": "December 13, 2026",
  "total_documents": 28,
- "total_stories": 32,
+ "total_stories": 36,
  "by_folder": {
   "01-books": 5,
   "02-essays-and-research": 7,
@@ -570,6 +570,47 @@
    "summary": "Dalio commissioned a personal submersible from Triton and in 2012 gave the company an emergency loan that saved it.",
    "sources": [
     "https://en.wikipedia.org/wiki/Triton_Submarines"
+   ]
+  },
+  {
+   "date": "1971-08-15",
+   "episode": "On the NYSE floor the day Nixon closed the gold window",
+   "status": "Reference entries",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Working a summer as a clerk on the Stock Exchange floor, Dalio watched Nixon take the dollar off gold; stocks rose the next day instead of falling.",
+   "sources": [
+    "https://www.wikiwand.com/en/Ray_Dalio",
+    "https://golden.com/wiki/Ray_Dalio-BYGG9GR"
+   ]
+  },
+  {
+   "date": "1970s",
+   "episode": "Fired from Shearson for punching his boss",
+   "status": "Dalio's account · Forbes",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "In his first job after Harvard Business School, at Shearson, Dalio punched his boss in the face and was fired; he called himself a 'dumb shit' to Forbes.",
+   "sources": [
+    "https://www.forbes.com/sites/kerryadolan/2017/10/03/worlds-largest-hedge-fund-manager-credits-principles-not-people-for-success/"
+   ]
+  },
+  {
+   "date": "1970s",
+   "episode": "Advising cattle ranchers",
+   "status": "Reference entry",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "At Shearson his job was advising cattle ranchers, grain producers and other farmers on hedging.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ray_Dalio"
+   ]
+  },
+  {
+   "date": "2017",
+   "episode": "Getting Gates and Musk to take a personality test",
+   "status": "Forbes",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Dalio persuaded Bill Gates, Elon Musk and Reed Hastings to take an hour-long personality test.",
+   "sources": [
+    "https://www.forbes.com/sites/kerryadolan/2017/10/03/worlds-largest-hedge-fund-manager-credits-principles-not-people-for-success/"
    ]
   }
  ]
