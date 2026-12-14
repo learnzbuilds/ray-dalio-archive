@@ -3,7 +3,7 @@
  "author": "Ray Dalio",
  "generated": "December 13, 2026",
  "total_documents": 28,
- "total_stories": 36,
+ "total_stories": 38,
  "by_folder": {
   "01-books": 5,
   "02-essays-and-research": 7,
@@ -611,6 +611,27 @@
    "summary": "Dalio persuaded Bill Gates, Elon Musk and Reed Hastings to take an hour-long personality test.",
    "sources": [
     "https://www.forbes.com/sites/kerryadolan/2017/10/03/worlds-largest-hedge-fund-manager-credits-principles-not-people-for-success/"
+   ]
+  },
+  {
+   "date": "1950s",
+   "episode": "A jazz clarinetist at the Copacabana",
+   "status": "Profile",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "His father, Marino, played clarinet and saxophone in Manhattan clubs like the Copacabana; Ray was an only child.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ray_Dalio",
+    "https://www.shortform.com/blog/ray-dalio-early-life/"
+   ]
+  },
+  {
+   "date": "1960s",
+   "episode": "Family dinners on Park Avenue",
+   "status": "Reference entry",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Golfer George Leib and his wife Isabelle invited the teenage caddie to their Park Avenue apartment for family dinners and holidays.",
+   "sources": [
+    "https://golden.com/wiki/Ray_Dalio-BYGG9GR"
    ]
   }
  ]

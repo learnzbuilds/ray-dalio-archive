@@ -8,12 +8,12 @@ Most stories here are Dalio's own retellings in interviews and podcasts; the sta
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**36 episodes** across 2 sections.
+**38 episodes** across 2 sections.
 
 ## Sections
 
 - [Stories Dalio tells about his life (21)](#stories-dalio-tells-about-his-life)
-- [Small moments: neighbors, family, coworkers, chance meetings (15)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (17)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories Dalio tells about his life
 
@@ -46,7 +46,9 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | Date | Episode | Verification status | Summary | Source |
 | --- | --- | --- | --- | --- |
 | 1950s | A bad student with a bad rote memory | Dalio's firsthand account · New Yorker | Dalio told the New Yorker he was a bad student in Manhasset's public school who disliked studying. | [New Yorker profile (PDF)](https://www.cmgwealth.com/wp-content/uploads/2012/10/Dalio_NewYorker_07252011.pdf) |
+| 1950s | A jazz clarinetist at the Copacabana | Profile | His father, Marino, played clarinet and saxophone in Manhattan clubs like the Copacabana; Ray was an only child. | [Wikipedia](https://en.wikipedia.org/wiki/Ray_Dalio) · [Shortform on Principles](https://www.shortform.com/blog/ray-dalio-early-life/) |
 | 1960s | A summer job from a golfer's son | Reporting | At the Links, Dalio caddied for George Leib; Leib's son later gave him a summer job at his trading firm. | [Investing.com](https://investing.com/academy/statistics/ray-dalio-facts) |
+| 1960s | Family dinners on Park Avenue | Reference entry | Golfer George Leib and his wife Isabelle invited the teenage caddie to their Park Avenue apartment for family dinners and holidays. | [Golden wiki](https://golden.com/wiki/Ray_Dalio-BYGG9GR) |
 | 1969 | Following the Beatles to meditation | Profile | When the Beatles went to India to study with the Maharishi, Dalio figured meditation might be worth trying; he later called it the biggest single influence on his life. | [Academy of Achievement](https://achievement.org/achiever/ray-dalio/) · [Wiley excerpt](https://catalogimages.wiley.com/images/db/pdf/9781118971178.excerpt.pdf) |
 | 1970s | Trading out of a converted barn | Reference entry | After Harvard, Dalio moved to Wilton, Connecticut, and traded out of a converted barn. | [Wikipedia](https://en.wikipedia.org/wiki/Ray_Dalio) |
 | 1970s | Fired from Shearson for punching his boss | Dalio's account · Forbes | In his first job after Harvard Business School, at Shearson, Dalio punched his boss in the face and was fired; he called himself a 'dumb shit' to Forbes. | [Forbes](https://www.forbes.com/sites/kerryadolan/2017/10/03/worlds-largest-hedge-fund-manager-credits-principles-not-people-for-success/) |
