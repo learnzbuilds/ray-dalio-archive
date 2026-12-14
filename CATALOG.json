@@ -3,7 +3,7 @@
  "author": "Ray Dalio",
  "generated": "December 13, 2026",
  "total_documents": 28,
- "total_stories": 38,
+ "total_stories": 42,
  "by_folder": {
   "01-books": 5,
   "02-essays-and-research": 7,
@@ -632,6 +632,47 @@
    "summary": "Golfer George Leib and his wife Isabelle invited the teenage caddie to their Park Avenue apartment for family dinners and holidays.",
    "sources": [
     "https://golden.com/wiki/Ray_Dalio-BYGG9GR"
+   ]
+  },
+  {
+   "date": "1961",
+   "episode": "Carrying bags for Leib and Stott",
+   "status": "Dalio's account · CNBC",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "At the Long Island club Dalio caddied for George Leib and Donald Stott, two men with Wall Street ties, and listened to them talk shop.",
+   "sources": [
+    "https://www.cnbc.com/2022/06/08/billionaire-ray-dalio-credits-market-savvy-to-conversation-at-age-12.html",
+    "https://fortune.com/2026/06/29/ray-dalio-academic-golf-caddy-investing-hiring-talent/"
+   ]
+  },
+  {
+   "date": "1960s",
+   "episode": "$6 a bag, and Nixon on the course",
+   "status": "Dalio's account · CNBC",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "He saved about $6 a bag from caddying at a club whose players included Wall Street traders and future president Richard Nixon.",
+   "sources": [
+    "https://www.cnbc.com/2019/05/01/billionaire-ray-dalio-bought-his-first-stock-at-age-12.html"
+   ]
+  },
+  {
+   "date": "2019",
+   "episode": "Telling Reddit his first stock was 'stupid'",
+   "status": "Reddit AMA as reported",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "In a Reddit AMA, Dalio called his Northeast Airlines buy stupid: it was about to go bankrupt and was simply the only stock he could afford under $5.",
+   "sources": [
+    "https://benzinga.com/z/11831270"
+   ]
+  },
+  {
+   "date": "2017",
+   "episode": "Caddie stories with a golf writer",
+   "status": "Interview · Golf.com",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Talking with a Golf.com writer, Dalio called his caddie start at The Links lucky because it was within walking distance and was where he first heard stock talk.",
+   "sources": [
+    "https://golf.com/news/ray-dalio-one-of-the-worlds-wealthiest-men-got-his-start-carrying-clubs/"
    ]
   }
  ]

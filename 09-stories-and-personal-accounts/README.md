@@ -8,12 +8,12 @@ Most stories here are Dalio's own retellings in interviews and podcasts; the sta
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**38 episodes** across 2 sections.
+**42 episodes** across 2 sections.
 
 ## Sections
 
 - [Stories Dalio tells about his life (21)](#stories-dalio-tells-about-his-life)
-- [Small moments: neighbors, family, coworkers, chance meetings (17)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (21)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories Dalio tells about his life
 
@@ -49,6 +49,8 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 1950s | A jazz clarinetist at the Copacabana | Profile | His father, Marino, played clarinet and saxophone in Manhattan clubs like the Copacabana; Ray was an only child. | [Wikipedia](https://en.wikipedia.org/wiki/Ray_Dalio) · [Shortform on Principles](https://www.shortform.com/blog/ray-dalio-early-life/) |
 | 1960s | A summer job from a golfer's son | Reporting | At the Links, Dalio caddied for George Leib; Leib's son later gave him a summer job at his trading firm. | [Investing.com](https://investing.com/academy/statistics/ray-dalio-facts) |
 | 1960s | Family dinners on Park Avenue | Reference entry | Golfer George Leib and his wife Isabelle invited the teenage caddie to their Park Avenue apartment for family dinners and holidays. | [Golden wiki](https://golden.com/wiki/Ray_Dalio-BYGG9GR) |
+| 1960s | $6 a bag, and Nixon on the course | Dalio's account · CNBC | He saved about $6 a bag from caddying at a club whose players included Wall Street traders and future president Richard Nixon. | [CNBC 2019](https://www.cnbc.com/2019/05/01/billionaire-ray-dalio-bought-his-first-stock-at-age-12.html) |
+| 1961 | Carrying bags for Leib and Stott | Dalio's account · CNBC | At the Long Island club Dalio caddied for George Leib and Donald Stott, two men with Wall Street ties, and listened to them talk shop. | [CNBC 2022](https://www.cnbc.com/2022/06/08/billionaire-ray-dalio-credits-market-savvy-to-conversation-at-age-12.html) · [Fortune 2026](https://fortune.com/2026/06/29/ray-dalio-academic-golf-caddy-investing-hiring-talent/) |
 | 1969 | Following the Beatles to meditation | Profile | When the Beatles went to India to study with the Maharishi, Dalio figured meditation might be worth trying; he later called it the biggest single influence on his life. | [Academy of Achievement](https://achievement.org/achiever/ray-dalio/) · [Wiley excerpt](https://catalogimages.wiley.com/images/db/pdf/9781118971178.excerpt.pdf) |
 | 1970s | Trading out of a converted barn | Reference entry | After Harvard, Dalio moved to Wilton, Connecticut, and traded out of a converted barn. | [Wikipedia](https://en.wikipedia.org/wiki/Ray_Dalio) |
 | 1970s | Fired from Shearson for punching his boss | Dalio's account · Forbes | In his first job after Harvard Business School, at Shearson, Dalio punched his boss in the face and was fired; he called himself a 'dumb shit' to Forbes. | [Forbes](https://www.forbes.com/sites/kerryadolan/2017/10/03/worlds-largest-hedge-fund-manager-credits-principles-not-people-for-success/) |
@@ -62,3 +64,5 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 2011 | 'Don't do that' to a young analyst | Reported scene · New Yorker | A New Yorker writer watched Dalio stop a young employee from guessing at an answer, telling him he had a tendency to do that; the analyst left to do careful calculations. | [New Yorker profile (PDF)](https://www.cmgwealth.com/wp-content/uploads/2012/10/Dalio_NewYorker_07252011.pdf) |
 | 2012 | Saving the submarine builder | Reference entry | Dalio commissioned a personal submersible from Triton and in 2012 gave the company an emergency loan that saved it. | [Wikipedia (Triton)](https://en.wikipedia.org/wiki/Triton_Submarines) |
 | 2017 | Getting Gates and Musk to take a personality test | Forbes | Dalio persuaded Bill Gates, Elon Musk and Reed Hastings to take an hour-long personality test. | [Forbes](https://www.forbes.com/sites/kerryadolan/2017/10/03/worlds-largest-hedge-fund-manager-credits-principles-not-people-for-success/) |
+| 2017 | Caddie stories with a golf writer | Interview · Golf.com | Talking with a Golf.com writer, Dalio called his caddie start at The Links lucky because it was within walking distance and was where he first heard stock talk. | [Golf.com](https://golf.com/news/ray-dalio-one-of-the-worlds-wealthiest-men-got-his-start-carrying-clubs/) |
+| 2019 | Telling Reddit his first stock was 'stupid' | Reddit AMA as reported | In a Reddit AMA, Dalio called his Northeast Airlines buy stupid: it was about to go bankrupt and was simply the only stock he could afford under $5. | [Benzinga](https://benzinga.com/z/11831270) |

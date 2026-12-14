@@ -2,7 +2,7 @@
 
 [Repository overview](README.md)
 
-28 indexed documents and 38 stories. Generated December 13, 2026.
+28 indexed documents and 42 stories. Generated December 13, 2026.
 
 ## Books (2017–2025) (5)
 
@@ -62,6 +62,6 @@
 | 2005-01-01 | [Largest hedge fund in the world](06-bridgewater/2005-01-01-largest-hedge-fund-in-the-world.md) | record | [Wikiwand](https://www.wikiwand.com/en/articles/Ray_Dalio) |
 | 2007-01-01 | [Calling the 2008 crisis](06-bridgewater/2007-01-01-calling-the-2008-crisis.md) | record | [Wikiwand](https://www.wikiwand.com/en/articles/Ray_Dalio) |
 
-## Stories (38)
+## Stories (42)
 
 See [09-stories-and-personal-accounts/README.md](09-stories-and-personal-accounts/README.md).
