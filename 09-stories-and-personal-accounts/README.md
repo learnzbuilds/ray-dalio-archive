@@ -8,12 +8,12 @@ Most stories here are Dalio's own retellings in interviews and podcasts; the sta
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**26 episodes** across 2 sections.
+**32 episodes** across 2 sections.
 
 ## Sections
 
 - [Stories Dalio tells about his life (21)](#stories-dalio-tells-about-his-life)
-- [Small moments: neighbors, family, coworkers, chance meetings (5)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (11)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories Dalio tells about his life
 
@@ -46,7 +46,13 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | Date | Episode | Verification status | Summary | Source |
 | --- | --- | --- | --- | --- |
 | 1950s | A bad student with a bad rote memory | Dalio's firsthand account · New Yorker | Dalio told the New Yorker he was a bad student in Manhasset's public school who disliked studying. | [New Yorker profile (PDF)](https://www.cmgwealth.com/wp-content/uploads/2012/10/Dalio_NewYorker_07252011.pdf) |
+| 1960s | A summer job from a golfer's son | Reporting | At the Links, Dalio caddied for George Leib; Leib's son later gave him a summer job at his trading firm. | [Investing.com](https://investing.com/academy/statistics/ray-dalio-facts) |
 | 1969 | Following the Beatles to meditation | Profile | When the Beatles went to India to study with the Maharishi, Dalio figured meditation might be worth trying; he later called it the biggest single influence on his life. | [Academy of Achievement](https://achievement.org/achiever/ray-dalio/) · [Wiley excerpt](https://catalogimages.wiley.com/images/db/pdf/9781118971178.excerpt.pdf) |
+| 1970s | Trading out of a converted barn | Reference entry | After Harvard, Dalio moved to Wilton, Connecticut, and traded out of a converted barn. | [Wikipedia](https://en.wikipedia.org/wiki/Ray_Dalio) |
+| 1978 | Naming his son after cattle | Unverified wiki claim | One wiki says his eldest son Devon was named after North Devon cattle because Dalio was deep in cattle futures at the time. | [EverybodyWiki](https://en.everybodywiki.com/Ray_Dalio_Draft) |
+| 1980s | All-night Christmas parties in Wilton | Former employee's account | With fewer than 20 employees there was no dress code and the Christmas parties at Dalio's Wilton house ran all night. | [Maxim](https://www.maxim.com/news/ray-dalio-titan-2018-4/) |
+| 1990 | Throwing up mid-meeting | Former employee's account · Maxim | An early employee recalled Dalio coming in sick around 1990, insisting on a scheduled meeting, dragging the garbage can over halfway through, throwing up, and carrying on. | [Maxim](https://www.maxim.com/news/ray-dalio-titan-2018-4/) |
 | 1995 | Sending Matt, 11, to school in Beijing | Dalio's firsthand account · Principles | Dalio and his wife sent their 11-year-old son Matt to live for a year with family friend Madame Gu and attend an all-Chinese school; Gu had stayed with the Dalios in America around Tiananmen. | [Principles (PDF)](https://uploads-ssl.webflow.com/5dfc6b53305f515787db819a/5e035622ed2a277eb557c13a_Principles%20-%20Dalio,%20Ray.pdf) · [Fortune](https://fortune.com/2022/01/10/ray-dalio-bridgewater-china-us-common-prosperity/) |
 | 1996 | An orphanage visit becomes a charity | Foundation history | Matt visited a Chinese orphanage, came home and founded China Care, which raised nearly $15 million for special-needs orphans; the family says that is where its giving began. | [Dalio Philanthropies](https://www.daliophilanthropies.org/about/) |
 | 2011 | 'Don't do that' to a young analyst | Reported scene · New Yorker | A New Yorker writer watched Dalio stop a young employee from guessing at an answer, telling him he had a tendency to do that; the analyst left to do careful calculations. | [New Yorker profile (PDF)](https://www.cmgwealth.com/wp-content/uploads/2012/10/Dalio_NewYorker_07252011.pdf) |
+| 2012 | Saving the submarine builder | Reference entry | Dalio commissioned a personal submersible from Triton and in 2012 gave the company an emergency loan that saved it. | [Wikipedia (Triton)](https://en.wikipedia.org/wiki/Triton_Submarines) |

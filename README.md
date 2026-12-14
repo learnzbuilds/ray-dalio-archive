@@ -5,12 +5,12 @@ A structured Markdown index of Ray Dalio's public work: the Principles books (se
 ## Browse the archive
 
 - [Catalog](CATALOG.md) for every indexed talk, letter, interview and book.
-- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 26 episodes with verification status and sources.
+- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 32 episodes with verification status and sources.
 
 ## Archive statistics
 
 - **Indexed documents:** 28 Markdown files with YAML frontmatter
-- **Stories:** 26 sourced episodes
+- **Stories:** 32 sourced episodes
 - **Time span:** 1975–2025
 - **Machine-readable index:** [`CATALOG.json`](CATALOG.json) and [`CATALOG.md`](CATALOG.md)
 
@@ -24,7 +24,7 @@ A structured Markdown index of Ray Dalio's public work: the Principles books (se
 | [`04-testimony-and-early-calls/`](04-testimony-and-early-calls/) | Testimony and Early Public Calls (1982) | 1 |
 | [`05-interviews-and-podcasts/`](05-interviews-and-podcasts/) | Interviews and Podcasts | 6 |
 | [`06-bridgewater/`](06-bridgewater/) | Bridgewater Milestones | 4 |
-| [`09-stories-and-personal-accounts/`](09-stories-and-personal-accounts/) | Stories and Personal Accounts | 26 stories |
+| [`09-stories-and-personal-accounts/`](09-stories-and-personal-accounts/) | Stories and Personal Accounts | 32 stories |
 
 ## Metadata schema (YAML frontmatter)
 

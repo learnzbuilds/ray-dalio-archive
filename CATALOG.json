@@ -3,7 +3,7 @@
  "author": "Ray Dalio",
  "generated": "December 13, 2026",
  "total_documents": 28,
- "total_stories": 26,
+ "total_stories": 32,
  "by_folder": {
   "01-books": 5,
   "02-essays-and-research": 7,
@@ -510,6 +510,66 @@
    "sources": [
     "https://achievement.org/achiever/ray-dalio/",
     "https://catalogimages.wiley.com/images/db/pdf/9781118971178.excerpt.pdf"
+   ]
+  },
+  {
+   "date": "1990",
+   "episode": "Throwing up mid-meeting",
+   "status": "Former employee's account · Maxim",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "An early employee recalled Dalio coming in sick around 1990, insisting on a scheduled meeting, dragging the garbage can over halfway through, throwing up, and carrying on.",
+   "sources": [
+    "https://www.maxim.com/news/ray-dalio-titan-2018-4/"
+   ]
+  },
+  {
+   "date": "1980s",
+   "episode": "All-night Christmas parties in Wilton",
+   "status": "Former employee's account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "With fewer than 20 employees there was no dress code and the Christmas parties at Dalio's Wilton house ran all night.",
+   "sources": [
+    "https://www.maxim.com/news/ray-dalio-titan-2018-4/"
+   ]
+  },
+  {
+   "date": "1970s",
+   "episode": "Trading out of a converted barn",
+   "status": "Reference entry",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "After Harvard, Dalio moved to Wilton, Connecticut, and traded out of a converted barn.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ray_Dalio"
+   ]
+  },
+  {
+   "date": "1978",
+   "episode": "Naming his son after cattle",
+   "status": "Unverified wiki claim",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "One wiki says his eldest son Devon was named after North Devon cattle because Dalio was deep in cattle futures at the time.",
+   "sources": [
+    "https://en.everybodywiki.com/Ray_Dalio_Draft"
+   ]
+  },
+  {
+   "date": "1960s",
+   "episode": "A summer job from a golfer's son",
+   "status": "Reporting",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "At the Links, Dalio caddied for George Leib; Leib's son later gave him a summer job at his trading firm.",
+   "sources": [
+    "https://investing.com/academy/statistics/ray-dalio-facts"
+   ]
+  },
+  {
+   "date": "2012",
+   "episode": "Saving the submarine builder",
+   "status": "Reference entry",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Dalio commissioned a personal submersible from Triton and in 2012 gave the company an emergency loan that saved it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Triton_Submarines"
    ]
   }
  ]
