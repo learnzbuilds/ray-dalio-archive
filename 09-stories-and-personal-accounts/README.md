@@ -8,11 +8,12 @@ Most stories here are Dalio's own retellings in interviews and podcasts; the sta
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**21 episodes** across 1 sections.
+**26 episodes** across 2 sections.
 
 ## Sections
 
 - [Stories Dalio tells about his life (21)](#stories-dalio-tells-about-his-life)
+- [Small moments: neighbors, family, coworkers, chance meetings (5)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories Dalio tells about his life
 
@@ -39,3 +40,13 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 2023 | Digital Ray | Product record | Dalio launched an AI tool trained to share his decision-making principles. | [principles.com](https://principles.com/) |
 | 2024-10 | Handing Bridgewater to the next generation | Recorded interview | In conversation with CEO David McCormick, Dalio described moving from running Bridgewater to mentoring. | [Bridgewater](https://bridgewater.com/people/ray-dalio) |
 | 2026 | Fraud warning on fake Dalio accounts | Official notice | Principles.com warns that Dalio only uses his official social accounts and never contacts people through WhatsApp or Telegram. | [principles.com](https://www.principles.com/fraud-warning) |
+
+## Small moments: neighbors, family, coworkers, chance meetings
+
+| Date | Episode | Verification status | Summary | Source |
+| --- | --- | --- | --- | --- |
+| 1950s | A bad student with a bad rote memory | Dalio's firsthand account · New Yorker | Dalio told the New Yorker he was a bad student in Manhasset's public school who disliked studying. | [New Yorker profile (PDF)](https://www.cmgwealth.com/wp-content/uploads/2012/10/Dalio_NewYorker_07252011.pdf) |
+| 1969 | Following the Beatles to meditation | Profile | When the Beatles went to India to study with the Maharishi, Dalio figured meditation might be worth trying; he later called it the biggest single influence on his life. | [Academy of Achievement](https://achievement.org/achiever/ray-dalio/) · [Wiley excerpt](https://catalogimages.wiley.com/images/db/pdf/9781118971178.excerpt.pdf) |
+| 1995 | Sending Matt, 11, to school in Beijing | Dalio's firsthand account · Principles | Dalio and his wife sent their 11-year-old son Matt to live for a year with family friend Madame Gu and attend an all-Chinese school; Gu had stayed with the Dalios in America around Tiananmen. | [Principles (PDF)](https://uploads-ssl.webflow.com/5dfc6b53305f515787db819a/5e035622ed2a277eb557c13a_Principles%20-%20Dalio,%20Ray.pdf) · [Fortune](https://fortune.com/2022/01/10/ray-dalio-bridgewater-china-us-common-prosperity/) |
+| 1996 | An orphanage visit becomes a charity | Foundation history | Matt visited a Chinese orphanage, came home and founded China Care, which raised nearly $15 million for special-needs orphans; the family says that is where its giving began. | [Dalio Philanthropies](https://www.daliophilanthropies.org/about/) |
+| 2011 | 'Don't do that' to a young analyst | Reported scene · New Yorker | A New Yorker writer watched Dalio stop a young employee from guessing at an answer, telling him he had a tendency to do that; the analyst left to do careful calculations. | [New Yorker profile (PDF)](https://www.cmgwealth.com/wp-content/uploads/2012/10/Dalio_NewYorker_07252011.pdf) |

@@ -3,7 +3,7 @@
  "author": "Ray Dalio",
  "generated": "December 13, 2026",
  "total_documents": 28,
- "total_stories": 21,
+ "total_stories": 26,
  "by_folder": {
   "01-books": 5,
   "02-essays-and-research": 7,
@@ -458,6 +458,58 @@
    "summary": "Principles.com warns that Dalio only uses his official social accounts and never contacts people through WhatsApp or Telegram.",
    "sources": [
     "https://www.principles.com/fraud-warning"
+   ]
+  },
+  {
+   "date": "1995",
+   "episode": "Sending Matt, 11, to school in Beijing",
+   "status": "Dalio's firsthand account · Principles",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Dalio and his wife sent their 11-year-old son Matt to live for a year with family friend Madame Gu and attend an all-Chinese school; Gu had stayed with the Dalios in America around Tiananmen.",
+   "sources": [
+    "https://uploads-ssl.webflow.com/5dfc6b53305f515787db819a/5e035622ed2a277eb557c13a_Principles%20-%20Dalio,%20Ray.pdf",
+    "https://fortune.com/2022/01/10/ray-dalio-bridgewater-china-us-common-prosperity/"
+   ]
+  },
+  {
+   "date": "1996",
+   "episode": "An orphanage visit becomes a charity",
+   "status": "Foundation history",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Matt visited a Chinese orphanage, came home and founded China Care, which raised nearly $15 million for special-needs orphans; the family says that is where its giving began.",
+   "sources": [
+    "https://www.daliophilanthropies.org/about/"
+   ]
+  },
+  {
+   "date": "2011",
+   "episode": "'Don't do that' to a young analyst",
+   "status": "Reported scene · New Yorker",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "A New Yorker writer watched Dalio stop a young employee from guessing at an answer, telling him he had a tendency to do that; the analyst left to do careful calculations.",
+   "sources": [
+    "https://www.cmgwealth.com/wp-content/uploads/2012/10/Dalio_NewYorker_07252011.pdf"
+   ]
+  },
+  {
+   "date": "1950s",
+   "episode": "A bad student with a bad rote memory",
+   "status": "Dalio's firsthand account · New Yorker",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Dalio told the New Yorker he was a bad student in Manhasset's public school who disliked studying.",
+   "sources": [
+    "https://www.cmgwealth.com/wp-content/uploads/2012/10/Dalio_NewYorker_07252011.pdf"
+   ]
+  },
+  {
+   "date": "1969",
+   "episode": "Following the Beatles to meditation",
+   "status": "Profile",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "When the Beatles went to India to study with the Maharishi, Dalio figured meditation might be worth trying; he later called it the biggest single influence on his life.",
+   "sources": [
+    "https://achievement.org/achiever/ray-dalio/",
+    "https://catalogimages.wiley.com/images/db/pdf/9781118971178.excerpt.pdf"
    ]
   }
  ]
