@@ -1,0 +1,464 @@
+{
+ "name": "Ray Dalio Archive",
+ "author": "Ray Dalio",
+ "generated": "December 13, 2026",
+ "total_documents": 28,
+ "total_stories": 21,
+ "by_folder": {
+  "01-books": 5,
+  "02-essays-and-research": 7,
+  "03-videos-and-talks": 5,
+  "04-testimony-and-early-calls": 1,
+  "05-interviews-and-podcasts": 6,
+  "06-bridgewater": 4
+ },
+ "documents": [
+  {
+   "title": "Bridgewater founded in a two-bedroom apartment",
+   "date": "1975-01-01",
+   "category": "record",
+   "source": "Bridgewater: Our Founder",
+   "url": "https://www.bridgewater.com/our-founder",
+   "path": "06-bridgewater/1975-01-01-bridgewater-founded-in-a-two-bedroom-apartment.md"
+  },
+  {
+   "title": "Congressional testimony and Wall Street Week appearance on a coming depression",
+   "date": "1982-08-01",
+   "category": "testimony",
+   "source": "Institutional Investor",
+   "url": "https://www.institutionalinvestor.com/article/2bsvvqs6ph9xpipo69jb4/portfolio/the-education-of-ray-dalio",
+   "path": "04-testimony-and-early-calls/1982-08-01-congressional-testimony-and-wall-street-week-appearance-on-a-coming-depression.md"
+  },
+  {
+   "title": "First managed account: $5 million from the World Bank",
+   "date": "1985-01-01",
+   "category": "record",
+   "source": "Bridgewater: Our Founder",
+   "url": "https://www.bridgewater.com/our-founder",
+   "path": "06-bridgewater/1985-01-01-first-managed-account-5-million-from-the-world-bank.md"
+  },
+  {
+   "title": "Largest hedge fund in the world",
+   "date": "2005-01-01",
+   "category": "record",
+   "source": "Wikiwand",
+   "url": "https://www.wikiwand.com/en/articles/Ray_Dalio",
+   "path": "06-bridgewater/2005-01-01-largest-hedge-fund-in-the-world.md"
+  },
+  {
+   "title": "Calling the 2008 crisis",
+   "date": "2007-01-01",
+   "category": "record",
+   "source": "Wikiwand",
+   "url": "https://www.wikiwand.com/en/articles/Ray_Dalio",
+   "path": "06-bridgewater/2007-01-01-calling-the-2008-crisis.md"
+  },
+  {
+   "title": "How the Economic Machine Works: A Template for Understanding What Is Happening Now",
+   "date": "2008-01-01",
+   "category": "essay",
+   "source": "economicprinciples.org",
+   "url": "https://economicprinciples.org/how-the-economic-machine-works",
+   "path": "02-essays-and-research/2008-01-01-how-the-economic-machine-works-a-template-for-understanding-what-is-happening-no.md"
+  },
+  {
+   "title": "How the Economic Machine Works (30-minute animated video)",
+   "date": "2013-09-22",
+   "category": "video",
+   "source": "economicprinciples.org",
+   "url": "https://economicprinciples.org/how-the-economic-machine-works",
+   "path": "03-videos-and-talks/2013-09-22-how-the-economic-machine-works-30-minute-animated-video.md"
+  },
+  {
+   "title": "How the Economic Machine Works: conversation with Larry Summers at Harvard",
+   "date": "2013-11-01",
+   "category": "talk",
+   "source": "Apple Podcasts",
+   "url": "https://podcasts.apple.com/gb/podcast/how-the-economic-machine-works/id971506193",
+   "path": "03-videos-and-talks/2013-11-01-how-the-economic-machine-works-conversation-with-larry-summers-at-harvard.md"
+  },
+  {
+   "title": "Productivity and Structural Reform",
+   "date": "2016-01-01",
+   "category": "essay",
+   "source": "economicprinciples.org",
+   "url": "https://economicprinciples.org/ja",
+   "path": "02-essays-and-research/2016-01-01-productivity-and-structural-reform.md"
+  },
+  {
+   "title": "Populism: The Phenomenon",
+   "date": "2017-03-01",
+   "category": "essay",
+   "source": "economicprinciples.org",
+   "url": "https://economicprinciples.org/how-the-economic-machine-works",
+   "path": "02-essays-and-research/2017-03-01-populism-the-phenomenon.md"
+  },
+  {
+   "title": "How to Build a Company Where the Best Ideas Win (TED2017)",
+   "date": "2017-04-24",
+   "category": "talk",
+   "source": "TED",
+   "url": "https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win/up-next",
+   "path": "03-videos-and-talks/2017-04-24-how-to-build-a-company-where-the-best-ideas-win-ted2017.md"
+  },
+  {
+   "title": "The Tim Ferriss Show #264: The Steve Jobs of Investing",
+   "date": "2017-09-13",
+   "category": "interview",
+   "source": "tim.blog transcript",
+   "url": "https://tim.blog/2018/02/01/the-tim-ferriss-show-transcripts-ray-dalio/",
+   "path": "05-interviews-and-podcasts/2017-09-13-the-tim-ferriss-show-264-the-steve-jobs-of-investing.md"
+  },
+  {
+   "title": "Principles: Life and Work",
+   "date": "2017-09-19",
+   "category": "book",
+   "source": "principles.com",
+   "url": "https://principles.com/",
+   "path": "01-books/2017-09-19-principles-life-and-work.md"
+  },
+  {
+   "title": "Principles for Navigating Big Debt Crises",
+   "date": "2018-09-01",
+   "category": "book",
+   "source": "principles.com (free PDF)",
+   "url": "https://www.principles.com/big-debt-crises/",
+   "path": "01-books/2018-09-01-principles-for-navigating-big-debt-crises.md"
+  },
+  {
+   "title": "Talks at Google",
+   "date": "2018-10-23",
+   "category": "talk",
+   "source": "Google transcript PDF",
+   "url": "https://services.google.com/fh/files/misc/talks_at_google_-_ep_11_-_2018_10_23_-_ray_dallo.pdf",
+   "path": "03-videos-and-talks/2018-10-23-talks-at-google.md"
+  },
+  {
+   "title": "Why and How Capitalism Needs to Be Reformed",
+   "date": "2019-04-01",
+   "category": "essay",
+   "source": "economicprinciples.org",
+   "url": "https://economicprinciples.org/how-the-economic-machine-works",
+   "path": "02-essays-and-research/2019-04-01-why-and-how-capitalism-needs-to-be-reformed.md"
+  },
+  {
+   "title": "Stanford GSB View From The Top",
+   "date": "2019-05-20",
+   "category": "interview",
+   "source": "Stanford GSB",
+   "url": "https://gsb.stanford.edu/insights/bridgewater-investments-founder-ray-dalio-invest-idea-meritocracy",
+   "path": "05-interviews-and-podcasts/2019-05-20-stanford-gsb-view-from-the-top.md"
+  },
+  {
+   "title": "Paradigm Shifts",
+   "date": "2019-07-01",
+   "category": "essay",
+   "source": "economicprinciples.org",
+   "url": "https://economicprinciples.org:443",
+   "path": "02-essays-and-research/2019-07-01-paradigm-shifts.md"
+  },
+  {
+   "title": "Principles for Success",
+   "date": "2019-11-01",
+   "category": "book",
+   "source": "principles.com",
+   "url": "https://principles.com/",
+   "path": "01-books/2019-11-01-principles-for-success.md"
+  },
+  {
+   "title": "Lex Fridman Podcast #54",
+   "date": "2019-12-05",
+   "category": "interview",
+   "source": "Karpathy's Lexicap transcript",
+   "url": "https://karpathy.ai/lexicap/0054-large.html",
+   "path": "05-interviews-and-podcasts/2019-12-05-lex-fridman-podcast-54.md"
+  },
+  {
+   "title": "Our Biggest Economic, Social, and Political Issue: The Two Economies (Top 40% and Bottom 60%)",
+   "date": "2020-01-01",
+   "category": "essay",
+   "source": "economicprinciples.org",
+   "url": "https://economicprinciples.org/how-the-economic-machine-works",
+   "path": "02-essays-and-research/2020-01-01-our-biggest-economic-social-and-political-issue-the-two-economies-top-40-and-bot.md"
+  },
+  {
+   "title": "Primer on Universal Basic Income",
+   "date": "2020-06-01",
+   "category": "essay",
+   "source": "economicprinciples.org",
+   "url": "https://economicprinciples.org/ja",
+   "path": "02-essays-and-research/2020-06-01-primer-on-universal-basic-income.md"
+  },
+  {
+   "title": "Principles for Dealing with the Changing World Order",
+   "date": "2021-11-30",
+   "category": "book",
+   "source": "economicprinciples.org",
+   "url": "https://economicprinciples.org:443",
+   "path": "01-books/2021-11-30-principles-for-dealing-with-the-changing-world-order.md"
+  },
+  {
+   "title": "Principles for Dealing with the Changing World Order (animated video)",
+   "date": "2022-03-01",
+   "category": "video",
+   "source": "principles.com",
+   "url": "https://principles.com/",
+   "path": "03-videos-and-talks/2022-03-01-principles-for-dealing-with-the-changing-world-order-animated-video.md"
+  },
+  {
+   "title": "Armchair Expert with Dax Shepard",
+   "date": "2022-06-01",
+   "category": "interview",
+   "source": "CNBC write-up",
+   "url": "https://www.cnbc.com/2022/06/02/ray-dalio-going-broke-was-one-of-the-best-things-to-ever-happen-to-me.html",
+   "path": "05-interviews-and-podcasts/2022-06-01-armchair-expert-with-dax-shepard.md"
+  },
+  {
+   "title": "Conversation with David McCormick on the transition of Bridgewater",
+   "date": "2024-10-03",
+   "category": "interview",
+   "source": "Bridgewater",
+   "url": "https://bridgewater.com/people/ray-dalio",
+   "path": "05-interviews-and-podcasts/2024-10-03-conversation-with-david-mccormick-on-the-transition-of-bridgewater.md"
+  },
+  {
+   "title": "How Countries Go Broke: The Big Cycle",
+   "date": "2025-06-03",
+   "category": "book",
+   "source": "economicprinciples.org",
+   "url": "https://economicprinciples.org:443/how-countries-go-broke",
+   "path": "01-books/2025-06-03-how-countries-go-broke-the-big-cycle.md"
+  },
+  {
+   "title": "92nd Street Y with David Rubenstein",
+   "date": "2025-08-13",
+   "category": "interview",
+   "source": "Yahoo Finance write-up",
+   "url": "https://finance.yahoo.com/news/ray-dalio-learned-huge-investment-141512061.html",
+   "path": "05-interviews-and-podcasts/2025-08-13-92nd-street-y-with-david-rubenstein.md"
+  }
+ ],
+ "stories": [
+  {
+   "date": "1961",
+   "episode": "$300 of caddie money into Northeast Airlines",
+   "status": "Dalio's firsthand account · multiple interviews",
+   "group": "Stories Dalio tells about his life",
+   "summary": "At 12, after hearing golfers talk stocks, he put about $300 of caddying money into Northeast Airlines because it was the only company he knew under $5 a share. It nearly went bust, got bought, and tripled. He was hooked.",
+   "sources": [
+    "https://www.bridgewater.com/our-founder",
+    "https://www.cnbc.com/2019/05/01/billionaire-ray-dalio-bought-his-first-stock-at-age-12.html",
+    "https://fortune.com/2026/06/29/ray-dalio-academic-golf-caddy-investing-hiring-talent/"
+   ]
+  },
+  {
+   "date": "1960s",
+   "episode": "Caddying for Nixon and the Duke of Windsor",
+   "status": "Dalio's firsthand account",
+   "group": "Stories Dalio tells about his life",
+   "summary": "Among his boyhood jobs as a paperboy, snow shoveler and caddie, Dalio carried bags for Richard Nixon and the Duke of Windsor.",
+   "sources": [
+    "https://gsb.stanford.edu/insights/bridgewater-investments-founder-ray-dalio-invest-idea-meritocracy"
+   ]
+  },
+  {
+   "date": "1960s",
+   "episode": "The cheap-stock logic he later called dumb",
+   "status": "Dalio's firsthand account",
+   "group": "Stories Dalio tells about his life",
+   "summary": "Dalio said he bought the airline because a low price meant more shares, so more profit if it rose, reasoning he later called dumb.",
+   "sources": [
+    "https://fortune.com/2026/06/29/ray-dalio-academic-golf-caddy-investing-hiring-talent/?rand=8593"
+   ]
+  },
+  {
+   "date": "1960s",
+   "episode": "A high-school portfolio",
+   "status": "Reference entry",
+   "group": "Stories Dalio tells about his life",
+   "summary": "By the time he finished Herricks High School he had built a portfolio worth several thousand dollars.",
+   "sources": [
+    "https://en.wikipedia.com/wiki/Ray Dalio",
+    "https://maxim.com/news/ray-dalio-titan-2018-4"
+   ]
+  },
+  {
+   "date": "1970s",
+   "episode": "Punching his boss",
+   "status": "Dalio's firsthand account · podcast",
+   "group": "Stories Dalio tells about his life",
+   "summary": "Dalio recalled punching his boss early in his career, part of why he decided to strike out on his own.",
+   "sources": [
+    "https://ca.sports.yahoo.com/news/ray-dalio-shares-career-lessons-184500940.html"
+   ]
+  },
+  {
+   "date": "1975",
+   "episode": "Starting in the spare bedroom",
+   "status": "Firm history",
+   "group": "Stories Dalio tells about his life",
+   "summary": "Bridgewater began in Dalio's two-bedroom Manhattan apartment.",
+   "sources": [
+    "https://tim.blog/?p=37455"
+   ]
+  },
+  {
+   "date": "1981",
+   "episode": "Moving to Westport",
+   "status": "Reference entry",
+   "group": "Stories Dalio tells about his life",
+   "summary": "Bridgewater opened its Westport office in 1981 because Dalio and his wife wanted to raise a family there.",
+   "sources": [
+    "https://en.wikipedia.com/wiki/Ray Dalio"
+   ]
+  },
+  {
+   "date": "1980s",
+   "episode": "The hedge that made McNuggets possible",
+   "status": "Dalio's firsthand account · reporting",
+   "group": "Stories Dalio tells about his life",
+   "summary": "McDonald's needed a fixed chicken price to launch McNuggets. Dalio helped a chicken producer lock in corn and soymeal costs with futures so it could offer that price, and the product launched in 1983.",
+   "sources": [
+    "https://fortune.com/2026/08/14/secret-history-ray-dalio-chicken-mcnuggets-hedge-mcdonalds/",
+    "https://ca.sports.yahoo.com/news/ray-dalio-shares-career-lessons-184500940.html",
+    "https://www.leadersmag.com/issues/2021.4_oct/PDFs/LEADERS-Bridgewater-Associates.pdf"
+   ]
+  },
+  {
+   "date": "1982",
+   "episode": "Calling the default, missing the market",
+   "status": "Dalio's firsthand account · profiles",
+   "group": "Stories Dalio tells about his life",
+   "summary": "Dalio predicted Mexico's default and was right, but bet that a depression would follow. The Fed eased in August 1982 and stocks began a long bull market.",
+   "sources": [
+    "https://www.institutionalinvestor.com/article/2bsvvqs6ph9xpipo69jb4/portfolio/the-education-of-ray-dalio",
+    "https://businessinsider.in/ray-dalio-says-going-broke-in-1982-was-the-best-thing-that-ever-happened-to-him/amp_articleshow/58167310.cms"
+   ]
+  },
+  {
+   "date": "1982",
+   "episode": "Down to one employee",
+   "status": "Reported account",
+   "group": "Stories Dalio tells about his life",
+   "summary": "Losses forced Dalio to lay off everyone until Bridgewater was just him.",
+   "sources": [
+    "https://www.institutionalinvestor.com/index%2ephp/article/2bsvvqs6ph9xpipo69jb4/portfolio/the-education-of-ray-dalio",
+    "https://www.moneytalksnews.com/it-didnt-take-me-long-to-lose-money-in-the-markets-legendary-investor-ray-dalio-learned-the-hard-way/"
+   ]
+  },
+  {
+   "date": "1982",
+   "episode": "Borrowing $4,000 from his dad",
+   "status": "Dalio's firsthand account · many interviews",
+   "group": "Stories Dalio tells about his life",
+   "summary": "So broke he could not pay family bills, Dalio borrowed $4,000 from his father. He calls it painful and among the best things that happened to him. One 2025 X post dates the loan to 1979.",
+   "sources": [
+    "https://www.cnbc.com/2022/06/02/ray-dalio-going-broke-was-one-of-the-best-things-to-ever-happen-to-me.html",
+    "https://www.benzinga.com/markets/tech/25/12/49246523/ray-dalio-once-had-to-borrow-4000-from-his-dad-to-make-ends-meet-but-says-it-was-the-best-thing-that-ever-happened-to-him-heres-why"
+   ]
+  },
+  {
+   "date": "1982",
+   "episode": "From arrogance to humility",
+   "status": "Dalio's firsthand account",
+   "group": "Stories Dalio tells about his life",
+   "summary": "Dalio said failing gave him the humility to balance his audacity and made him seek out people who would disagree with him.",
+   "sources": [
+    "https://gsb.stanford.edu/insights/bridgewater-investments-founder-ray-dalio-invest-idea-meritocracy"
+   ]
+  },
+  {
+   "date": "1982",
+   "episode": "How can I know I'm right?",
+   "status": "Reporting on his account",
+   "group": "Stories Dalio tells about his life",
+   "summary": "After the loss, his first question became how to trust his own assumptions, which led to stress-testing ideas against smart critics.",
+   "sources": [
+    "https://moneywise.com/investing/investing-basics/ray-dalio-1982-debt-crisis-investing-lessons-diversification"
+   ]
+  },
+  {
+   "date": "1985",
+   "episode": "The World Bank's $5 million",
+   "status": "Firm history",
+   "group": "Stories Dalio tells about his life",
+   "summary": "Bridgewater's research won a $5 million World Bank account, its first directly managed institutional money.",
+   "sources": [
+    "https://www.bridgewater.com/our-founder"
+   ]
+  },
+  {
+   "date": "1980s",
+   "episode": "Kodak and the big pensions",
+   "status": "Reference entry · profile",
+   "group": "Stories Dalio tells about his life",
+   "summary": "Eastman Kodak's pension and later General Motors' and Singapore's GIC followed the World Bank.",
+   "sources": [
+    "https://maxim.com/news/ray-dalio-titan-2018-4",
+    "https://en.wikipedia.com/wiki/Ray Dalio"
+   ]
+  },
+  {
+   "date": "2017",
+   "episode": "The app that rates colleagues on 100 traits",
+   "status": "Recorded talk · reporting",
+   "group": "Stories Dalio tells about his life",
+   "summary": "In his TED talk Dalio showed the dot-collector tool Bridgewater uses to rate each other live in meetings.",
+   "sources": [
+    "https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win/up-next",
+    "https://www.goodreads.com/author_blog_posts/15704805-ray-dalio-the-steve-jobs-of-investing?tab=author"
+   ]
+  },
+  {
+   "date": "2017",
+   "episode": "'A professional mistake maker'",
+   "status": "Recorded interview",
+   "group": "Stories Dalio tells about his life",
+   "summary": "Opening his first long podcast, Dalio called himself a professional mistake maker because markets require betting against the consensus.",
+   "sources": [
+    "https://tim.blog/2018/02/01/the-tim-ferriss-show-transcripts-ray-dalio/"
+   ]
+  },
+  {
+   "date": "2018",
+   "episode": "Giving Big Debt Crises away",
+   "status": "Publisher record",
+   "group": "Stories Dalio tells about his life",
+   "summary": "Dalio released Big Debt Crises as a free PDF for the tenth anniversary of the 2008 crisis, with an endorsement from Ben Bernanke.",
+   "sources": [
+    "https://marketfolly.com/2018/10/ray-dalios-principles-for-navigating.html",
+    "https://www.principles.com/big-debt-crises/"
+   ]
+  },
+  {
+   "date": "2023",
+   "episode": "Digital Ray",
+   "status": "Product record",
+   "group": "Stories Dalio tells about his life",
+   "summary": "Dalio launched an AI tool trained to share his decision-making principles.",
+   "sources": [
+    "https://principles.com/"
+   ]
+  },
+  {
+   "date": "2024-10",
+   "episode": "Handing Bridgewater to the next generation",
+   "status": "Recorded interview",
+   "group": "Stories Dalio tells about his life",
+   "summary": "In conversation with CEO David McCormick, Dalio described moving from running Bridgewater to mentoring.",
+   "sources": [
+    "https://bridgewater.com/people/ray-dalio"
+   ]
+  },
+  {
+   "date": "2026",
+   "episode": "Fraud warning on fake Dalio accounts",
+   "status": "Official notice",
+   "group": "Stories Dalio tells about his life",
+   "summary": "Principles.com warns that Dalio only uses his official social accounts and never contacts people through WhatsApp or Telegram.",
+   "sources": [
+    "https://www.principles.com/fraud-warning"
+   ]
+  }
+ ]
+}
